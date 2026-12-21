@@ -1,0 +1,6 @@
+candidate_id,proposed_brand,product_id,proposed_selling_price,expected_marketing_budget,initial_investment,expected_launch_month,target_customer_segment,estimated_monthly_sales,scenario_description
+LAUNCH-01,Rainora,NEW-01,26.0,6000.0,22000.0,2027-01,Premium Professionals,294,Ultralight windproof auto-open/close compact for commuters; premium finish.
+LAUNCH-02,Rainora,NEW-02,17.0,3000.0,11000.0,2027-02,Fashion-conscious Young Adults,323,Fashion-led floral compact for young adults at a mid-market price.
+LAUNCH-03,Rainora,NEW-03,24.0,5000.0,28000.0,2027-03,Fashion-conscious Young Adults,61,"Transparent dome umbrella with a moulded canopy; high tooling cost, niche appeal."
+LAUNCH-04,Rainora,NEW-04,14.0,2500.0,8000.0,2027-01,Budget Shoppers,310,Classic black stick umbrella entering a crowded segment at a low price.
+LAUNCH-05,Rainora,NEW-05,12.0,3500.0,12000.0,2027-02,Families with Children,60,Safety-tip kids umbrella with animal prints.

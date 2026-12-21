@@ -1,0 +1,660 @@
+{
+  "encoder": "hog_color",
+  "dim": 383,
+  "created_at": "2026-12-14T05:29:07+00:00",
+  "n_images": 75,
+  "images": {
+    "CMP-01_detail": {
+      "row": 0,
+      "product_id": "CMP-01",
+      "view": "detail",
+      "sha256": "110afac4a514248af9b62861af2830f5f10ed3355675ef51d119f28e05ad427c",
+      "encoder": "hog_color"
+    },
+    "CMP-01_folded": {
+      "row": 1,
+      "product_id": "CMP-01",
+      "view": "folded",
+      "sha256": "a5f1aac9f05c9c3f0302265b43d2d471805193a8582087c7f650b297cab202f8",
+      "encoder": "hog_color"
+    },
+    "CMP-01_open": {
+      "row": 2,
+      "product_id": "CMP-01",
+      "view": "open",
+      "sha256": "b6b273cf4fb3bfc5ede1fce86fbdda6158b7c3bce58aece4b2949f5df21ac754",
+      "encoder": "hog_color"
+    },
+    "CMP-02_detail": {
+      "row": 3,
+      "product_id": "CMP-02",
+      "view": "detail",
+      "sha256": "656a4edbed22f4ca11779938673fff44a9268c7cf6a47ac27ef6544f155d1e61",
+      "encoder": "hog_color"
+    },
+    "CMP-02_folded": {
+      "row": 4,
+      "product_id": "CMP-02",
+      "view": "folded",
+      "sha256": "e8626e5859fba567f73cb17f6bc238b77ba5bb53cd907c85ccd2a8d65c4b40a9",
+      "encoder": "hog_color"
+    },
+    "CMP-02_open": {
+      "row": 5,
+      "product_id": "CMP-02",
+      "view": "open",
+      "sha256": "44bfc20433c39b1d98e602cf034b9258686a2d6eb2bcefaf7a494fbb6d0c0ea9",
+      "encoder": "hog_color"
+    },
+    "CMP-03_detail": {
+      "row": 6,
+      "product_id": "CMP-03",
+      "view": "detail",
+      "sha256": "6f548bd23ed4df2d15faa9128857d4a84ec6d4fcf0a6d455b704fcb9009b9604",
+      "encoder": "hog_color"
+    },
+    "CMP-03_folded": {
+      "row": 7,
+      "product_id": "CMP-03",
+      "view": "folded",
+      "sha256": "c8c64cabec3a611cc242c88fc99d385254703537c4a73e88187ac2ec6eb7f59f",
+      "encoder": "hog_color"
+    },
+    "CMP-03_open": {
+      "row": 8,
+      "product_id": "CMP-03",
+      "view": "open",
+      "sha256": "dd0e6fbbe4c8388291d3048025a4d67bd696511cc52cc1333ff416b2eeceb9e2",
+      "encoder": "hog_color"
+    },
+    "CMP-04_detail": {
+      "row": 9,
+      "product_id": "CMP-04",
+      "view": "detail",
+      "sha256": "b6a799fcc902a53c1992e158b7330bf2ff630e637f31edcdf5dca4a937ff0433",
+      "encoder": "hog_color"
+    },
+    "CMP-04_folded": {
+      "row": 10,
+      "product_id": "CMP-04",
+      "view": "folded",
+      "sha256": "d46dcbb97460bbbdf8a12ec54752890ab37e7fd1643e8cf5a296c602bc28d960",
+      "encoder": "hog_color"
+    },
+    "CMP-04_open": {
+      "row": 11,
+      "product_id": "CMP-04",
+      "view": "open",
+      "sha256": "a525b2dbd5a4dacb0706648d03fe0a4023629dfbab48594b8b3e9a8e0530ca7a",
+      "encoder": "hog_color"
+    },
+    "CMP-05_detail": {
+      "row": 12,
+      "product_id": "CMP-05",
+      "view": "detail",
+      "sha256": "35dc7726395da255ad4077e7377ec73b0301c0f496e4d54d74800500e2575ec0",
+      "encoder": "hog_color"
+    },
+    "CMP-05_folded": {
+      "row": 13,
+      "product_id": "CMP-05",
+      "view": "folded",
+      "sha256": "6ef5bb1fafee88ac1e68ac5acb986763db746e0b273b29a5982b358cfc5e60bf",
+      "encoder": "hog_color"
+    },
+    "CMP-05_open": {
+      "row": 14,
+      "product_id": "CMP-05",
+      "view": "open",
+      "sha256": "cd6dd8d13891a4ddf01eee8739e41d34532c6fc5159953fa42d6f1d7cca80eb2",
+      "encoder": "hog_color"
+    },
+    "CMP-06_detail": {
+      "row": 15,
+      "product_id": "CMP-06",
+      "view": "detail",
+      "sha256": "9902168817e71feabeb04eb6c6537576c4c026013e4c6ef200ae499062b81898",
+      "encoder": "hog_color"
+    },
+    "CMP-06_folded": {
+      "row": 16,
+      "product_id": "CMP-06",
+      "view": "folded",
+      "sha256": "05ac09b819c28dd41b75fcfff9e41e1159a8cf7ca4c69df81fdf7c92ee10f74c",
+      "encoder": "hog_color"
+    },
+    "CMP-06_open": {
+      "row": 17,
+      "product_id": "CMP-06",
+      "view": "open",
+      "sha256": "3695232d62507ef752933c2d345016358cce62ca914cf7364c3249067fb797ae",
+      "encoder": "hog_color"
+    },
+    "CMP-07_detail": {
+      "row": 18,
+      "product_id": "CMP-07",
+      "view": "detail",
+      "sha256": "7f7ceeed205608d62973beb71edb80ecb747ef62a280ecebae9b1713fe9afd48",
+      "encoder": "hog_color"
+    },
+    "CMP-07_folded": {
+      "row": 19,
+      "product_id": "CMP-07",
+      "view": "folded",
+      "sha256": "744342c6474ad7455244dbf98abb3f0400da4586a325069b3c6f521de2c5c8b7",
+      "encoder": "hog_color"
+    },
+    "CMP-07_open": {
+      "row": 20,
+      "product_id": "CMP-07",
+      "view": "open",
+      "sha256": "d6a67a499253a95ac3839ebaf44fbcd26db1ceb8a537a9e46d114a17fda4681c",
+      "encoder": "hog_color"
+    },
+    "CMP-08_detail": {
+      "row": 21,
+      "product_id": "CMP-08",
+      "view": "detail",
+      "sha256": "6b9edecfe66451a63ac0a1632eea2932aa0c39968dc912264e3c6b0ba9211a46",
+      "encoder": "hog_color"
+    },
+    "CMP-08_folded": {
+      "row": 22,
+      "product_id": "CMP-08",
+      "view": "folded",
+      "sha256": "b7267351d641ac74cc50858e844df93860d1d457720257a43b4827f76cb874fa",
+      "encoder": "hog_color"
+    },
+    "CMP-08_open": {
+      "row": 23,
+      "product_id": "CMP-08",
+      "view": "open",
+      "sha256": "6e0d448ba2f58d0b35b44014c5ab97dc4497ca1852bc4fe4b9ca733f31aaea86",
+      "encoder": "hog_color"
+    },
+    "CMP-09_detail": {
+      "row": 24,
+      "product_id": "CMP-09",
+      "view": "detail",
+      "sha256": "41695b8191c206929d671adeea7a63c0c798be84733b54ef1d8f941f034e986f",
+      "encoder": "hog_color"
+    },
+    "CMP-09_folded": {
+      "row": 25,
+      "product_id": "CMP-09",
+      "view": "folded",
+      "sha256": "5b9b7b132a16e48f58f7bacf40951983e25cb5b4549e417541fc4595dc9bb552",
+      "encoder": "hog_color"
+    },
+    "CMP-09_open": {
+      "row": 26,
+      "product_id": "CMP-09",
+      "view": "open",
+      "sha256": "c89973fb371ce3d4c9c286d2631de62d90c6fe052102f11914e6417a1fe2c52e",
+      "encoder": "hog_color"
+    },
+    "CMP-10_detail": {
+      "row": 27,
+      "product_id": "CMP-10",
+      "view": "detail",
+      "sha256": "229a37289d0a97a935d7a4312ed7c33784cad123a1419ae3ec084b813c92a224",
+      "encoder": "hog_color"
+    },
+    "CMP-10_folded": {
+      "row": 28,
+      "product_id": "CMP-10",
+      "view": "folded",
+      "sha256": "982a1fe945dc99e11840d816e0b0c8136340e881785c07b543f36c3aa247e0a5",
+      "encoder": "hog_color"
+    },
+    "CMP-10_open": {
+      "row": 29,
+      "product_id": "CMP-10",
+      "view": "open",
+      "sha256": "431fd189d5d18db8fa6294c6c17a5eef3d3d77351b479cc307c61193e29f1141",
+      "encoder": "hog_color"
+    },
+    "NEW-01_detail": {
+      "row": 30,
+      "product_id": "NEW-01",
+      "view": "detail",
+      "sha256": "4029f3f4a322a751170be65eddfa0fbe0c9b21c86bf43af7eb30867edb3c56e1",
+      "encoder": "hog_color"
+    },
+    "NEW-01_folded": {
+      "row": 31,
+      "product_id": "NEW-01",
+      "view": "folded",
+      "sha256": "64916ff2b33088b3b5367d4e3f78e22f8db1cc2c3b025670ba6c72883100a11d",
+      "encoder": "hog_color"
+    },
+    "NEW-01_open": {
+      "row": 32,
+      "product_id": "NEW-01",
+      "view": "open",
+      "sha256": "c4548b6ac9999004d5812c9e77c0bf6fffa189abbf87981a1aeaddf13dfb4c94",
+      "encoder": "hog_color"
+    },
+    "NEW-02_detail": {
+      "row": 33,
+      "product_id": "NEW-02",
+      "view": "detail",
+      "sha256": "0a6efa0545fbfae79f7ec1f21d47892c90bf941340b72df0aa2eb515945845cf",
+      "encoder": "hog_color"
+    },
+    "NEW-02_folded": {
+      "row": 34,
+      "product_id": "NEW-02",
+      "view": "folded",
+      "sha256": "5e92600c7e7f92f1ef5bf16cbfde0588f6c165fee617c907ee742746d42d11b3",
+      "encoder": "hog_color"
+    },
+    "NEW-02_open": {
+      "row": 35,
+      "product_id": "NEW-02",
+      "view": "open",
+      "sha256": "73632a7f43f5a70bc6df99559f5ac0598c2a2cf3a4cc42649324431debbaf4a3",
+      "encoder": "hog_color"
+    },
+    "NEW-03_detail": {
+      "row": 36,
+      "product_id": "NEW-03",
+      "view": "detail",
+      "sha256": "5d86fb302723bf5e90ed64db8ac1f6f07c9451fbd4f5490630ffb744332ec2fc",
+      "encoder": "hog_color"
+    },
+    "NEW-03_folded": {
+      "row": 37,
+      "product_id": "NEW-03",
+      "view": "folded",
+      "sha256": "3b40f0fdae8148140a0cfe35b9a045480ec31ab05dc9caefd9c9cce35771d921",
+      "encoder": "hog_color"
+    },
+    "NEW-03_open": {
+      "row": 38,
+      "product_id": "NEW-03",
+      "view": "open",
+      "sha256": "5a0350e8f7a73c9d615f2e598b96ea740189424f129c370a8e236978aea206d8",
+      "encoder": "hog_color"
+    },
+    "NEW-04_detail": {
+      "row": 39,
+      "product_id": "NEW-04",
+      "view": "detail",
+      "sha256": "4f71dbb614672fc53d25d111a833f319268088eae678cb0cce9c3bf77b939937",
+      "encoder": "hog_color"
+    },
+    "NEW-04_folded": {
+      "row": 40,
+      "product_id": "NEW-04",
+      "view": "folded",
+      "sha256": "43d5e393740e670e741bb1bdd49d2c0c915c1c67f72156829b384dbe506b8992",
+      "encoder": "hog_color"
+    },
+    "NEW-04_open": {
+      "row": 41,
+      "product_id": "NEW-04",
+      "view": "open",
+      "sha256": "6494ba54d2ef8c0db34068df54c48533c49d0cf6716a31c656db12dcf4da0a31",
+      "encoder": "hog_color"
+    },
+    "NEW-05_detail": {
+      "row": 42,
+      "product_id": "NEW-05",
+      "view": "detail",
+      "sha256": "96207dc703be8a2ce3c50b6a773a27c5143ecc9278a70613919f137d2f06288f",
+      "encoder": "hog_color"
+    },
+    "NEW-05_folded": {
+      "row": 43,
+      "product_id": "NEW-05",
+      "view": "folded",
+      "sha256": "11c50b5beb1f9ed54eed183ae527f269c6d517c84d736a12051c79da65f9e807",
+      "encoder": "hog_color"
+    },
+    "NEW-05_open": {
+      "row": 44,
+      "product_id": "NEW-05",
+      "view": "open",
+      "sha256": "1802eb05f7e69fc9702af4732f9bc3b978f841cf20e0c4664cf94f21bb977920",
+      "encoder": "hog_color"
+    },
+    "SHP-01_detail": {
+      "row": 45,
+      "product_id": "SHP-01",
+      "view": "detail",
+      "sha256": "8121367727bdef1b0a431dc70fd067bc9804f3f7b25968239d16904e288dab2b",
+      "encoder": "hog_color"
+    },
+    "SHP-01_folded": {
+      "row": 46,
+      "product_id": "SHP-01",
+      "view": "folded",
+      "sha256": "c9d77666d7dcdc0522a2bcb34fcadd92d65741f393b327012d793f1e22003857",
+      "encoder": "hog_color"
+    },
+    "SHP-01_open": {
+      "row": 47,
+      "product_id": "SHP-01",
+      "view": "open",
+      "sha256": "4ec64f70f1d89f66952abd78f3fc9badd5909f1cfba8c689ee21af6113d9185f",
+      "encoder": "hog_color"
+    },
+    "SHP-02_detail": {
+      "row": 48,
+      "product_id": "SHP-02",
+      "view": "detail",
+      "sha256": "70d3c96817002a44e5c3c172a10e8629915d6ab1f9c5e4c3e6e745c1efc8b3eb",
+      "encoder": "hog_color"
+    },
+    "SHP-02_folded": {
+      "row": 49,
+      "product_id": "SHP-02",
+      "view": "folded",
+      "sha256": "5e88e27e6ceba9ac9200474589f388480aad097b5e8d98b4b4947f1a75167b53",
+      "encoder": "hog_color"
+    },
+    "SHP-02_open": {
+      "row": 50,
+      "product_id": "SHP-02",
+      "view": "open",
+      "sha256": "74c5e32fc8df6f7c858b515680b0ae3203baf20879fd5d27688033e58dfbe4d3",
+      "encoder": "hog_color"
+    },
+    "SHP-03_detail": {
+      "row": 51,
+      "product_id": "SHP-03",
+      "view": "detail",
+      "sha256": "9d2e8cbd0fdf3078fc6a285cc2eb04110aea901cdac792e674f51c8c8dd5c4ee",
+      "encoder": "hog_color"
+    },
+    "SHP-03_folded": {
+      "row": 52,
+      "product_id": "SHP-03",
+      "view": "folded",
+      "sha256": "a570a110bbec1d8a29e43d3e8380303e113db0016d906b9bda6780c71dc0022c",
+      "encoder": "hog_color"
+    },
+    "SHP-03_open": {
+      "row": 53,
+      "product_id": "SHP-03",
+      "view": "open",
+      "sha256": "b77bf9225b0077cb368a83fc1c51aca5712585df3261c0fb366c223482493998",
+      "encoder": "hog_color"
+    },
+    "SHP-04_detail": {
+      "row": 54,
+      "product_id": "SHP-04",
+      "view": "detail",
+      "sha256": "38b4973dd380829cc459c37370cb5a74b7851065328901dc5572b19532acf486",
+      "encoder": "hog_color"
+    },
+    "SHP-04_folded": {
+      "row": 55,
+      "product_id": "SHP-04",
+      "view": "folded",
+      "sha256": "c13687ee406d0ca48361bd3c181bc05dfe7af73dcd79701183e56ba7d01948eb",
+      "encoder": "hog_color"
+    },
+    "SHP-04_open": {
+      "row": 56,
+      "product_id": "SHP-04",
+      "view": "open",
+      "sha256": "7c9d1494288f0c35bccc2484f777e56bfd9f00c013afe72d93d88133eb1b99bb",
+      "encoder": "hog_color"
+    },
+    "SHP-05_detail": {
+      "row": 57,
+      "product_id": "SHP-05",
+      "view": "detail",
+      "sha256": "80779a780e49e7686332b790db6a0f427c80909772e089bf786a9adf52db1620",
+      "encoder": "hog_color"
+    },
+    "SHP-05_folded": {
+      "row": 58,
+      "product_id": "SHP-05",
+      "view": "folded",
+      "sha256": "94ba2797bfacc3016d75ea40f4542462f7bb15ac2fae0c66cfa4724d004d6df0",
+      "encoder": "hog_color"
+    },
+    "SHP-05_open": {
+      "row": 59,
+      "product_id": "SHP-05",
+      "view": "open",
+      "sha256": "56accfb27fe9392f73d7a0fd3a532d451377dc80587361080fba6b55b0620132",
+      "encoder": "hog_color"
+    },
+    "SHP-06_detail": {
+      "row": 60,
+      "product_id": "SHP-06",
+      "view": "detail",
+      "sha256": "89b027b85c8f9b1f1fad0ee5cf673339fef80dcf015f400a93aede01bab9d266",
+      "encoder": "hog_color"
+    },
+    "SHP-06_folded": {
+      "row": 61,
+      "product_id": "SHP-06",
+      "view": "folded",
+      "sha256": "ecec545687071e2abda1ac670da8fcaaf25c0b4fe4b289bf40bf20c8708ad32f",
+      "encoder": "hog_color"
+    },
+    "SHP-06_open": {
+      "row": 62,
+      "product_id": "SHP-06",
+      "view": "open",
+      "sha256": "f01f2c04abc1726876c081e45f7bd78a4ec289543eee7c9234ea977314f98b50",
+      "encoder": "hog_color"
+    },
+    "SHP-07_detail": {
+      "row": 63,
+      "product_id": "SHP-07",
+      "view": "detail",
+      "sha256": "1d3d016b129e2452612c827380e7d92fd17e6a8aa5a3438b32214972246f0f74",
+      "encoder": "hog_color"
+    },
+    "SHP-07_folded": {
+      "row": 64,
+      "product_id": "SHP-07",
+      "view": "folded",
+      "sha256": "c7516765b3dc7b97876a2504f78d374436810017fbf11e1d4cedf433e2e305a9",
+      "encoder": "hog_color"
+    },
+    "SHP-07_open": {
+      "row": 65,
+      "product_id": "SHP-07",
+      "view": "open",
+      "sha256": "25c28dfe57243a289ebbd668bf6d9fa019f6e09c67326a3caf77202c2de9fcec",
+      "encoder": "hog_color"
+    },
+    "SHP-08_detail": {
+      "row": 66,
+      "product_id": "SHP-08",
+      "view": "detail",
+      "sha256": "189e1e8d4f5eb8e93c77f10448d523328517eca00ed14b5b7f00fc95a0de0f19",
+      "encoder": "hog_color"
+    },
+    "SHP-08_folded": {
+      "row": 67,
+      "product_id": "SHP-08",
+      "view": "folded",
+      "sha256": "f05b241ea62bd05527870873aed88ed620491ebd374632bf64849e6b4d1eeae9",
+      "encoder": "hog_color"
+    },
+    "SHP-08_open": {
+      "row": 68,
+      "product_id": "SHP-08",
+      "view": "open",
+      "sha256": "cdba40b5c33fdbd155762dd51fa056fb62971d968399b78b09e366975bf83956",
+      "encoder": "hog_color"
+    },
+    "SHP-09_detail": {
+      "row": 69,
+      "product_id": "SHP-09",
+      "view": "detail",
+      "sha256": "cbdfd058ab53fbcbeb1eb399467bcbbce6dfe604a9fb4f7650856b7c675d7f7c",
+      "encoder": "hog_color"
+    },
+    "SHP-09_folded": {
+      "row": 70,
+      "product_id": "SHP-09",
+      "view": "folded",
+      "sha256": "a99e866597f342a704058ae5d59eff02b00261315d9286e79c8879cfbcb489d2",
+      "encoder": "hog_color"
+    },
+    "SHP-09_open": {
+      "row": 71,
+      "product_id": "SHP-09",
+      "view": "open",
+      "sha256": "3a73d5c3e3e5768617d769426d9827ea7370df382fb3781791afd992467a4736",
+      "encoder": "hog_color"
+    },
+    "SHP-10_detail": {
+      "row": 72,
+      "product_id": "SHP-10",
+      "view": "detail",
+      "sha256": "9d2f5c39953636483c3d009806dd661346719f7c55ae41b97dfe1f3ca4757ad5",
+      "encoder": "hog_color"
+    },
+    "SHP-10_folded": {
+      "row": 73,
+      "product_id": "SHP-10",
+      "view": "folded",
+      "sha256": "1c734e8674157a45138c0d1aabd816fab8481c828035a341391179b04eb91ade",
+      "encoder": "hog_color"
+    },
+    "SHP-10_open": {
+      "row": 74,
+      "product_id": "SHP-10",
+      "view": "open",
+      "sha256": "d682193f9a306c07846d2b718473f2d1e5d38cf73708b9d70f46548861cb29b2",
+      "encoder": "hog_color"
+    }
+  },
+  "product_to_rows": {
+    "CMP-01": [
+      0,
+      1,
+      2
+    ],
+    "CMP-02": [
+      3,
+      4,
+      5
+    ],
+    "CMP-03": [
+      6,
+      7,
+      8
+    ],
+    "CMP-04": [
+      9,
+      10,
+      11
+    ],
+    "CMP-05": [
+      12,
+      13,
+      14
+    ],
+    "CMP-06": [
+      15,
+      16,
+      17
+    ],
+    "CMP-07": [
+      18,
+      19,
+      20
+    ],
+    "CMP-08": [
+      21,
+      22,
+      23
+    ],
+    "CMP-09": [
+      24,
+      25,
+      26
+    ],
+    "CMP-10": [
+      27,
+      28,
+      29
+    ],
+    "NEW-01": [
+      30,
+      31,
+      32
+    ],
+    "NEW-02": [
+      33,
+      34,
+      35
+    ],
+    "NEW-03": [
+      36,
+      37,
+      38
+    ],
+    "NEW-04": [
+      39,
+      40,
+      41
+    ],
+    "NEW-05": [
+      42,
+      43,
+      44
+    ],
+    "SHP-01": [
+      45,
+      46,
+      47
+    ],
+    "SHP-02": [
+      48,
+      49,
+      50
+    ],
+    "SHP-03": [
+      51,
+      52,
+      53
+    ],
+    "SHP-04": [
+      54,
+      55,
+      56
+    ],
+    "SHP-05": [
+      57,
+      58,
+      59
+    ],
+    "SHP-06": [
+      60,
+      61,
+      62
+    ],
+    "SHP-07": [
+      63,
+      64,
+      65
+    ],
+    "SHP-08": [
+      66,
+      67,
+      68
+    ],
+    "SHP-09": [
+      69,
+      70,
+      71
+    ],
+    "SHP-10": [
+      72,
+      73,
+      74
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+scheme,feature_set,model,product_id,actual,predicted,group,product_type
+leave_one_product_out,baseline,global_mean,SHP-01,347.6546232876712,145.87454699922955,Existing,Compact Folding
+leave_one_product_out,baseline,type_mean,SHP-01,347.6546232876712,247.15965633407507,Existing,Compact Folding
+leave_one_product_out,metadata,ridge,SHP-01,347.6546232876712,176.1575064835675,Existing,Compact Folding
+leave_one_product_out,metadata,rf,SHP-01,347.6546232876712,157.71644128621162,Existing,Compact Folding
+leave_one_product_out,market,ridge,SHP-01,347.6546232876712,199.05011595181242,Existing,Compact Folding
+leave_one_product_out,market,rf,SHP-01,347.6546232876712,208.39056700629092,Existing,Compact Folding
+leave_one_product_out,image,ridge,SHP-01,347.6546232876712,193.6884304323268,Existing,Compact Folding
+leave_one_product_out,image,rf,SHP-01,347.6546232876712,192.64852343090254,Existing,Compact Folding
+leave_one_product_out,baseline,global_mean,SHP-02,313.6313356164383,146.66742093309256,Existing,Auto-Open Folding
+leave_one_product_out,baseline,type_mean,SHP-02,313.6313356164383,228.37250272307296,Existing,Auto-Open Folding
+leave_one_product_out,metadata,ridge,SHP-02,313.6313356164383,141.23350717965673,Existing,Auto-Open Folding
+leave_one_product_out,metadata,rf,SHP-02,313.6313356164383,127.16849546292188,Existing,Auto-Open Folding
+leave_one_product_out,market,ridge,SHP-02,313.6313356164383,169.5480653782061,Existing,Auto-Open Folding
+leave_one_product_out,market,rf,SHP-02,313.6313356164383,179.54481938359015,Existing,Auto-Open Folding
+leave_one_product_out,image,ridge,SHP-02,313.6313356164383,157.66064282380478,Existing,Auto-Open Folding
+leave_one_product_out,image,rf,SHP-02,313.6313356164383,171.47053851747506,Existing,Auto-Open Folding
+leave_one_product_out,baseline,global_mean,SHP-03,302.4153253424658,146.94880473992498,Existing,Compact Folding
+leave_one_product_out,baseline,type_mean,SHP-03,302.4153253424658,265.00232811073477,Existing,Compact Folding
+leave_one_product_out,metadata,ridge,SHP-03,302.4153253424658,216.297712472895,Existing,Compact Folding
+leave_one_product_out,metadata,rf,SHP-03,302.4153253424658,233.62707794209066,Existing,Compact Folding
+leave_one_product_out,market,ridge,SHP-03,302.4153253424658,246.78511817028308,Existing,Compact Folding
+leave_one_product_out,market,rf,SHP-03,302.4153253424658,223.75335321247744,Existing,Compact Folding
+leave_one_product_out,image,ridge,SHP-03,302.4153253424658,225.6910909989728,Existing,Compact Folding
+leave_one_product_out,image,rf,SHP-03,302.4153253424658,207.03762230228443,Existing,Compact Folding
+leave_one_product_out,baseline,global_mean,SHP-04,105.5722602739726,155.3179072940216,Existing,Stick
+leave_one_product_out,baseline,type_mean,SHP-04,105.5722602739726,147.68015350657654,Existing,Stick
+leave_one_product_out,metadata,ridge,SHP-04,105.5722602739726,153.72373701824108,Existing,Stick
+leave_one_product_out,metadata,rf,SHP-04,105.5722602739726,127.01410254880489,Existing,Stick
+leave_one_product_out,market,ridge,SHP-04,105.5722602739726,145.89280434156206,Existing,Stick
+leave_one_product_out,market,rf,SHP-04,105.5722602739726,144.7465237522971,Existing,Stick
+leave_one_product_out,image,ridge,SHP-04,105.5722602739726,151.6593883176019,Existing,Stick
+leave_one_product_out,image,rf,SHP-04,105.5722602739726,150.6648139586599,Existing,Stick
+leave_one_product_out,baseline,global_mean,SHP-05,119.8320205479452,154.28566605414557,Existing,Stick
+leave_one_product_out,baseline,type_mean,SHP-05,119.8320205479452,138.61511955722216,Existing,Stick
+leave_one_product_out,metadata,ridge,SHP-05,119.8320205479452,99.31468419684448,Existing,Stick
+leave_one_product_out,metadata,rf,SHP-05,119.8320205479452,97.75545492945476,Existing,Stick
+leave_one_product_out,market,ridge,SHP-05,119.8320205479452,118.69114728286584,Existing,Stick
+leave_one_product_out,market,rf,SHP-05,119.8320205479452,124.55782173961789,Existing,Stick
+leave_one_product_out,image,ridge,SHP-05,119.8320205479452,122.84593420661959,Existing,Stick
+leave_one_product_out,image,rf,SHP-05,119.8320205479452,146.97927013338057,Existing,Stick
+leave_one_product_out,baseline,global_mean,SHP-06,94.48133561643834,156.227891793695,Existing,UV Sun-Rain
+leave_one_product_out,baseline,type_mean,SHP-06,94.48133561643834,166.00000000000006,Existing,UV Sun-Rain
+leave_one_product_out,metadata,ridge,SHP-06,94.48133561643834,172.41907713390572,Existing,UV Sun-Rain
+leave_one_product_out,metadata,rf,SHP-06,94.48133561643834,188.52828793207686,Existing,UV Sun-Rain
+leave_one_product_out,market,ridge,SHP-06,94.48133561643834,177.81878576747027,Existing,UV Sun-Rain
+leave_one_product_out,market,rf,SHP-06,94.48133561643834,149.72299721703934,Existing,UV Sun-Rain
+leave_one_product_out,image,ridge,SHP-06,94.48133561643834,180.15112887067716,Existing,UV Sun-Rain
+leave_one_product_out,image,rf,SHP-06,94.48133561643834,146.18951775966895,Existing,UV Sun-Rain
+leave_one_product_out,baseline,global_mean,SHP-07,121.41643835616439,154.17904001580877,Existing,Windproof Vented
+leave_one_product_out,baseline,type_mean,SHP-07,121.41643835616439,170.00000000000006,Existing,Windproof Vented
+leave_one_product_out,metadata,ridge,SHP-07,121.41643835616439,126.71994314188633,Existing,Windproof Vented
+leave_one_product_out,metadata,rf,SHP-07,121.41643835616439,118.94821539140615,Existing,Windproof Vented
+leave_one_product_out,market,ridge,SHP-07,121.41643835616439,135.56941062973968,Existing,Windproof Vented
+leave_one_product_out,market,rf,SHP-07,121.41643835616439,123.77791188138816,Existing,Windproof Vented
+leave_one_product_out,image,ridge,SHP-07,121.41643835616439,145.09075861713464,Existing,Windproof Vented
+leave_one_product_out,image,rf,SHP-07,121.41643835616439,124.67731374254889,Existing,Windproof Vented
+leave_one_product_out,baseline,global_mean,SHP-08,79.34597602739726,157.67003258102514,Existing,Kids
+leave_one_product_out,baseline,type_mean,SHP-08,79.34597602739726,166.00000000000006,Existing,Kids
+leave_one_product_out,metadata,ridge,SHP-08,79.34597602739726,160.91288801965692,Existing,Kids
+leave_one_product_out,metadata,rf,SHP-08,79.34597602739726,135.47513676227894,Existing,Kids
+leave_one_product_out,market,ridge,SHP-08,79.34597602739726,137.79513158575168,Existing,Kids
+leave_one_product_out,market,rf,SHP-08,79.34597602739726,127.88589675105115,Existing,Kids
+leave_one_product_out,image,ridge,SHP-08,79.34597602739726,144.68125100853345,Existing,Kids
+leave_one_product_out,image,rf,SHP-08,79.34597602739726,137.52775831699302,Existing,Kids
+leave_one_product_out,baseline,global_mean,SHP-09,86.68433219178081,156.93769813710105,Existing,Transparent Dome
+leave_one_product_out,baseline,type_mean,SHP-09,86.68433219178081,133.0,Existing,Transparent Dome
+leave_one_product_out,metadata,ridge,SHP-09,86.68433219178081,136.22558337813095,Existing,Transparent Dome
+leave_one_product_out,metadata,rf,SHP-09,86.68433219178081,121.44580124845506,Existing,Transparent Dome
+leave_one_product_out,market,ridge,SHP-09,86.68433219178081,138.35672538930694,Existing,Transparent Dome
+leave_one_product_out,market,rf,SHP-09,86.68433219178081,122.34973231885695,Existing,Transparent Dome
+leave_one_product_out,image,ridge,SHP-09,86.68433219178081,138.46821359683452,Existing,Transparent Dome
+leave_one_product_out,image,rf,SHP-09,86.68433219178081,121.41919903226521,Existing,Transparent Dome
+leave_one_product_out,baseline,global_mean,SHP-10,133.8416095890411,153.39044324640622,Existing,Mini Pocket
+leave_one_product_out,baseline,type_mean,SHP-10,133.8416095890411,232.99999999999991,Existing,Mini Pocket
+leave_one_product_out,metadata,ridge,SHP-10,133.8416095890411,231.24925043214046,Existing,Mini Pocket
+leave_one_product_out,metadata,rf,SHP-10,133.8416095890411,231.87573927510547,Existing,Mini Pocket
+leave_one_product_out,market,ridge,SHP-10,133.8416095890411,208.23594614914515,Existing,Mini Pocket
+leave_one_product_out,market,rf,SHP-10,133.8416095890411,195.38945063784993,Existing,Mini Pocket
+leave_one_product_out,image,ridge,SHP-10,133.8416095890411,198.5938994253752,Existing,Mini Pocket
+leave_one_product_out,image,rf,SHP-10,133.8416095890411,202.3331239275569,Existing,Mini Pocket
+leave_one_product_out,baseline,global_mean,CMP-01,178.0,151.1057512722349,Competitor,Auto-Open Folding
+leave_one_product_out,baseline,type_mean,CMP-01,178.0,303.1402007910144,Competitor,Auto-Open Folding
+leave_one_product_out,metadata,ridge,CMP-01,178.0,217.1433861007273,Competitor,Auto-Open Folding
+leave_one_product_out,metadata,rf,CMP-01,178.0,213.2872448127363,Competitor,Auto-Open Folding
+leave_one_product_out,market,ridge,CMP-01,178.0,241.45698271597243,Competitor,Auto-Open Folding
+leave_one_product_out,market,rf,CMP-01,178.0,222.818725464699,Competitor,Auto-Open Folding
+leave_one_product_out,image,ridge,CMP-01,178.0,238.99336212648777,Competitor,Auto-Open Folding
+leave_one_product_out,image,rf,CMP-01,178.0,239.1724211320408,Competitor,Auto-Open Folding
+leave_one_product_out,baseline,global_mean,CMP-02,182.0,150.9291154461395,Competitor,Stick
+leave_one_product_out,baseline,type_mean,CMP-02,182.0,112.47638535463206,Competitor,Stick
+leave_one_product_out,metadata,ridge,CMP-02,182.0,159.21241127186084,Competitor,Stick
+leave_one_product_out,metadata,rf,CMP-02,182.0,169.90117590618567,Competitor,Stick
+leave_one_product_out,market,ridge,CMP-02,182.0,186.76456210143215,Competitor,Stick
+leave_one_product_out,market,rf,CMP-02,182.0,146.60320199606733,Competitor,Stick
+leave_one_product_out,image,ridge,CMP-02,182.0,180.2060656922507,Competitor,Stick
+leave_one_product_out,image,rf,CMP-02,182.0,143.92311172318855,Competitor,Stick
+leave_one_product_out,baseline,global_mean,CMP-03,202.0,150.1031719811279,Competitor,Compact Folding
+leave_one_product_out,baseline,type_mean,CMP-03,202.0,324.2469521959356,Competitor,Compact Folding
+leave_one_product_out,metadata,ridge,CMP-03,202.0,262.47807244130877,Competitor,Compact Folding
+leave_one_product_out,metadata,rf,CMP-03,202.0,269.0129695398884,Competitor,Compact Folding
+leave_one_product_out,market,ridge,CMP-03,202.0,301.1272896086541,Competitor,Compact Folding
+leave_one_product_out,market,rf,CMP-03,202.0,280.00992757729364,Competitor,Compact Folding
+leave_one_product_out,image,ridge,CMP-03,202.0,266.56839679277346,Competitor,Compact Folding
+leave_one_product_out,image,rf,CMP-03,202.0,256.95280443961764,Competitor,Compact Folding
+leave_one_product_out,baseline,global_mean,CMP-04,37.0,164.12971660067834,Competitor,Golf
+leave_one_product_out,baseline,type_mean,CMP-04,37.0,164.12971660067834,Competitor,Golf
+leave_one_product_out,metadata,ridge,CMP-04,37.0,149.99841228060603,Competitor,Golf
+leave_one_product_out,metadata,rf,CMP-04,37.0,163.29453353723733,Competitor,Golf
+leave_one_product_out,market,ridge,CMP-04,37.0,98.82083798557433,Competitor,Golf
+leave_one_product_out,market,rf,CMP-04,37.0,145.59671410304733,Competitor,Golf
+leave_one_product_out,image,ridge,CMP-04,37.0,100.62660621207849,Competitor,Golf
+leave_one_product_out,image,rf,CMP-04,37.0,152.7815564881734,Competitor,Golf
+leave_one_product_out,baseline,global_mean,CMP-05,293.0,147.19362959524227,Competitor,Auto-Open Folding
+leave_one_product_out,baseline,type_mean,CMP-05,293.0,236.27606256183893,Competitor,Auto-Open Folding
+leave_one_product_out,metadata,ridge,CMP-05,293.0,202.37421426611124,Competitor,Auto-Open Folding
+leave_one_product_out,metadata,rf,CMP-05,293.0,203.8118922665504,Competitor,Auto-Open Folding
+leave_one_product_out,market,ridge,CMP-05,293.0,235.6621358372222,Competitor,Auto-Open Folding
+leave_one_product_out,market,rf,CMP-05,293.0,206.00836290075614,Competitor,Auto-Open Folding
+leave_one_product_out,image,ridge,CMP-05,293.0,222.42181788431603,Competitor,Auto-Open Folding
+leave_one_product_out,image,rf,CMP-05,293.0,203.83273159251482,Competitor,Auto-Open Folding
+leave_one_product_out,baseline,global_mean,CMP-06,166.0,151.66185316375228,Competitor,Kids
+leave_one_product_out,baseline,type_mean,CMP-06,166.0,79.34597602739726,Competitor,Kids
+leave_one_product_out,metadata,ridge,CMP-06,166.0,111.89451263534787,Competitor,Kids
+leave_one_product_out,metadata,rf,CMP-06,166.0,124.41564217168239,Competitor,Kids
+leave_one_product_out,market,ridge,CMP-06,166.0,105.18120805886024,Competitor,Kids
+leave_one_product_out,market,rf,CMP-06,166.0,110.72109909577617,Competitor,Kids
+leave_one_product_out,image,ridge,CMP-06,166.0,103.64771003650182,Competitor,Kids
+leave_one_product_out,image,rf,CMP-06,166.0,112.64150984062483,Competitor,Kids
+leave_one_product_out,baseline,global_mean,CMP-07,170.0,151.47191077912538,Competitor,Windproof Vented
+leave_one_product_out,baseline,type_mean,CMP-07,170.0,121.41643835616433,Competitor,Windproof Vented
+leave_one_product_out,metadata,ridge,CMP-07,170.0,156.54747089913624,Competitor,Windproof Vented
+leave_one_product_out,metadata,rf,CMP-07,170.0,134.79201082096395,Competitor,Windproof Vented
+leave_one_product_out,market,ridge,CMP-07,170.0,144.14883632733392,Competitor,Windproof Vented
+leave_one_product_out,market,rf,CMP-07,170.0,118.91114921690146,Competitor,Windproof Vented
+leave_one_product_out,image,ridge,CMP-07,170.0,145.16456847469834,Competitor,Windproof Vented
+leave_one_product_out,image,rf,CMP-07,170.0,130.93720488133317,Competitor,Windproof Vented
+leave_one_product_out,baseline,global_mean,CMP-08,133.0,153.44137696153106,Competitor,Transparent Dome
+leave_one_product_out,baseline,type_mean,CMP-08,133.0,86.68433219178081,Competitor,Transparent Dome
+leave_one_product_out,metadata,ridge,CMP-08,133.0,96.17497924568119,Competitor,Transparent Dome
+leave_one_product_out,metadata,rf,CMP-08,133.0,130.87414710383717,Competitor,Transparent Dome
+leave_one_product_out,market,ridge,CMP-08,133.0,84.91334145415428,Competitor,Transparent Dome
+leave_one_product_out,market,rf,CMP-08,133.0,128.15847970057757,Competitor,Transparent Dome
+leave_one_product_out,image,ridge,CMP-08,133.0,86.57132691045348,Competitor,Transparent Dome
+leave_one_product_out,image,rf,CMP-08,133.0,107.62358370077823,Competitor,Transparent Dome
+leave_one_product_out,baseline,global_mean,CMP-09,166.0,151.66185316375228,Competitor,UV Sun-Rain
+leave_one_product_out,baseline,type_mean,CMP-09,166.0,94.48133561643833,Competitor,UV Sun-Rain
+leave_one_product_out,metadata,ridge,CMP-09,166.0,132.36578581062273,Competitor,UV Sun-Rain
+leave_one_product_out,metadata,rf,CMP-09,166.0,157.5732586538325,Competitor,UV Sun-Rain
+leave_one_product_out,market,ridge,CMP-09,166.0,112.74023907666665,Competitor,UV Sun-Rain
+leave_one_product_out,market,rf,CMP-09,166.0,139.12001161703697,Competitor,UV Sun-Rain
+leave_one_product_out,image,ridge,CMP-09,166.0,112.97141692061084,Competitor,UV Sun-Rain
+leave_one_product_out,image,rf,CMP-09,166.0,135.95477766082686,Competitor,UV Sun-Rain
+leave_one_product_out,baseline,global_mean,CMP-10,233.0,148.97948628746897,Competitor,Mini Pocket
+leave_one_product_out,baseline,type_mean,CMP-10,233.0,133.84160958904104,Competitor,Mini Pocket
+leave_one_product_out,metadata,ridge,CMP-10,233.0,154.0540015799424,Competitor,Mini Pocket
+leave_one_product_out,metadata,rf,CMP-10,233.0,180.24411824120108,Competitor,Mini Pocket
+leave_one_product_out,market,ridge,CMP-10,233.0,169.37831716902005,Competitor,Mini Pocket
+leave_one_product_out,market,rf,CMP-10,233.0,171.49971983267292,Competitor,Mini Pocket
+leave_one_product_out,image,ridge,CMP-10,233.0,164.14660919597503,Competitor,Mini Pocket
+leave_one_product_out,image,rf,CMP-10,233.0,181.04690254567168,Competitor,Mini Pocket
+leave_one_type_out,baseline,global_mean,SHP-01,347.6546232876712,137.1003526510047,Existing,Compact Folding
+leave_one_type_out,baseline,type_mean,SHP-01,347.6546232876712,137.1003526510047,Existing,Compact Folding
+leave_one_type_out,baseline,global_mean,SHP-03,302.4153253424658,137.1003526510047,Existing,Compact Folding
+leave_one_type_out,baseline,type_mean,SHP-03,302.4153253424658,137.1003526510047,Existing,Compact Folding
+leave_one_type_out,baseline,global_mean,CMP-03,202.0,137.1003526510047,Competitor,Compact Folding
+leave_one_type_out,baseline,type_mean,CMP-03,202.0,137.1003526510047,Competitor,Compact Folding
+leave_one_type_out,metadata,ridge,SHP-01,347.6546232876712,148.74724836709535,Existing,Compact Folding
+leave_one_type_out,metadata,ridge,SHP-03,302.4153253424658,167.6908799771824,Existing,Compact Folding
+leave_one_type_out,metadata,ridge,CMP-03,202.0,161.28381015112475,Competitor,Compact Folding
+leave_one_type_out,metadata,rf,SHP-01,347.6546232876712,132.42964427542114,Existing,Compact Folding
+leave_one_type_out,metadata,rf,SHP-03,302.4153253424658,136.81073162136045,Existing,Compact Folding
+leave_one_type_out,metadata,rf,CMP-03,202.0,183.6618769467778,Competitor,Compact Folding
+leave_one_type_out,market,ridge,SHP-01,347.6546232876712,175.72701550412404,Existing,Compact Folding
+leave_one_type_out,market,ridge,SHP-03,302.4153253424658,195.36661757222512,Existing,Compact Folding
+leave_one_type_out,market,ridge,CMP-03,202.0,216.8151430284754,Competitor,Compact Folding
+leave_one_type_out,market,rf,SHP-01,347.6546232876712,174.69355622161626,Existing,Compact Folding
+leave_one_type_out,market,rf,SHP-03,302.4153253424658,177.31224726032642,Existing,Compact Folding
+leave_one_type_out,market,rf,CMP-03,202.0,203.88224760853555,Competitor,Compact Folding
+leave_one_type_out,image,ridge,SHP-01,347.6546232876712,176.41476178553506,Existing,Compact Folding
+leave_one_type_out,image,ridge,SHP-03,302.4153253424658,196.86089933814563,Existing,Compact Folding
+leave_one_type_out,image,ridge,CMP-03,202.0,205.01932694051618,Competitor,Compact Folding
+leave_one_type_out,image,rf,SHP-01,347.6546232876712,162.28722828139084,Existing,Compact Folding
+leave_one_type_out,image,rf,SHP-03,302.4153253424658,168.48542601462557,Existing,Compact Folding
+leave_one_type_out,image,rf,CMP-03,202.0,177.92891184996967,Competitor,Compact Folding
+leave_one_type_out,baseline,global_mean,SHP-02,313.6313356164383,139.222340645914,Existing,Auto-Open Folding
+leave_one_type_out,baseline,type_mean,SHP-02,313.6313356164383,139.222340645914,Existing,Auto-Open Folding
+leave_one_type_out,baseline,global_mean,CMP-01,178.0,139.222340645914,Competitor,Auto-Open Folding
+leave_one_type_out,baseline,type_mean,CMP-01,178.0,139.222340645914,Competitor,Auto-Open Folding
+leave_one_type_out,baseline,global_mean,CMP-05,293.0,139.222340645914,Competitor,Auto-Open Folding
+leave_one_type_out,baseline,type_mean,CMP-05,293.0,139.222340645914,Competitor,Auto-Open Folding
+leave_one_type_out,metadata,ridge,SHP-02,313.6313356164383,116.85125683788067,Existing,Auto-Open Folding
+leave_one_type_out,metadata,ridge,CMP-01,178.0,158.06960466539914,Competitor,Auto-Open Folding
+leave_one_type_out,metadata,ridge,CMP-05,293.0,171.9709307462025,Competitor,Auto-Open Folding
+leave_one_type_out,metadata,rf,SHP-02,313.6313356164383,120.72630437327666,Existing,Auto-Open Folding
+leave_one_type_out,metadata,rf,CMP-01,178.0,161.284730181539,Competitor,Auto-Open Folding
+leave_one_type_out,metadata,rf,CMP-05,293.0,184.26352771903726,Competitor,Auto-Open Folding
+leave_one_type_out,market,ridge,SHP-02,313.6313356164383,147.0311279590635,Existing,Auto-Open Folding
+leave_one_type_out,market,ridge,CMP-01,178.0,184.17199528523628,Competitor,Auto-Open Folding
+leave_one_type_out,market,ridge,CMP-05,293.0,198.6612270761027,Competitor,Auto-Open Folding
+leave_one_type_out,market,rf,SHP-02,313.6313356164383,157.24892449223066,Existing,Auto-Open Folding
+leave_one_type_out,market,rf,CMP-01,178.0,170.16390455601413,Competitor,Auto-Open Folding
+leave_one_type_out,market,rf,CMP-05,293.0,196.85094582287644,Competitor,Auto-Open Folding
+leave_one_type_out,image,ridge,SHP-02,313.6313356164383,137.2495674106183,Existing,Auto-Open Folding
+leave_one_type_out,image,ridge,CMP-01,178.0,189.72794047231181,Competitor,Auto-Open Folding
+leave_one_type_out,image,ridge,CMP-05,293.0,192.9349483357242,Competitor,Auto-Open Folding
+leave_one_type_out,image,rf,SHP-02,313.6313356164383,155.8633083155865,Existing,Auto-Open Folding
+leave_one_type_out,image,rf,CMP-01,178.0,185.5119200773214,Competitor,Auto-Open Folding
+leave_one_type_out,image,rf,CMP-05,293.0,189.32464284271862,Competitor,Auto-Open Folding
+leave_one_type_out,baseline,global_mean,SHP-04,105.5722602739726,156.24205045080595,Existing,Stick
+leave_one_type_out,baseline,type_mean,SHP-04,105.5722602739726,156.24205045080595,Existing,Stick
+leave_one_type_out,baseline,global_mean,SHP-05,119.8320205479452,156.24205045080595,Existing,Stick
+leave_one_type_out,baseline,type_mean,SHP-05,119.8320205479452,156.24205045080595,Existing,Stick
+leave_one_type_out,baseline,global_mean,CMP-02,182.0,156.24205045080595,Competitor,Stick
+leave_one_type_out,baseline,type_mean,CMP-02,182.0,156.24205045080595,Competitor,Stick
+leave_one_type_out,metadata,ridge,SHP-04,105.5722602739726,153.94862274033588,Existing,Stick
+leave_one_type_out,metadata,ridge,SHP-05,119.8320205479452,111.44803590912905,Existing,Stick
+leave_one_type_out,metadata,ridge,CMP-02,182.0,171.33050149758947,Competitor,Stick
+leave_one_type_out,metadata,rf,SHP-04,105.5722602739726,129.80390208483084,Existing,Stick
+leave_one_type_out,metadata,rf,SHP-05,119.8320205479452,99.68714443781467,Existing,Stick
+leave_one_type_out,metadata,rf,CMP-02,182.0,168.51082101888053,Competitor,Stick
+leave_one_type_out,market,ridge,SHP-04,105.5722602739726,156.49720446051947,Existing,Stick
+leave_one_type_out,market,ridge,SHP-05,119.8320205479452,131.31093158644063,Existing,Stick
+leave_one_type_out,market,ridge,CMP-02,182.0,205.88473470232222,Competitor,Stick
+leave_one_type_out,market,rf,SHP-04,105.5722602739726,153.7819258300553,Existing,Stick
+leave_one_type_out,market,rf,SHP-05,119.8320205479452,140.37333217997147,Existing,Stick
+leave_one_type_out,market,rf,CMP-02,182.0,171.8332696134625,Competitor,Stick
+leave_one_type_out,image,ridge,SHP-04,105.5722602739726,161.12999252719268,Existing,Stick
+leave_one_type_out,image,ridge,SHP-05,119.8320205479452,135.02485785952575,Existing,Stick
+leave_one_type_out,image,ridge,CMP-02,182.0,205.68199616416058,Competitor,Stick
+leave_one_type_out,image,rf,SHP-04,105.5722602739726,158.79717482681443,Existing,Stick
+leave_one_type_out,image,rf,SHP-05,119.8320205479452,162.51075488564646,Existing,Stick
+leave_one_type_out,image,rf,CMP-02,182.0,177.05984302398178,Competitor,Stick
+leave_one_type_out,baseline,global_mean,SHP-06,94.48133561643834,155.7021861137762,Existing,UV Sun-Rain
+leave_one_type_out,baseline,type_mean,SHP-06,94.48133561643834,155.7021861137762,Existing,UV Sun-Rain
+leave_one_type_out,baseline,global_mean,CMP-09,166.0,155.7021861137762,Competitor,UV Sun-Rain
+leave_one_type_out,baseline,type_mean,CMP-09,166.0,155.7021861137762,Competitor,UV Sun-Rain
+leave_one_type_out,metadata,ridge,SHP-06,94.48133561643834,187.22647129980504,Existing,UV Sun-Rain
+leave_one_type_out,metadata,ridge,CMP-09,166.0,190.89028917067577,Competitor,UV Sun-Rain
+leave_one_type_out,metadata,rf,SHP-06,94.48133561643834,208.2177210777661,Existing,UV Sun-Rain
+leave_one_type_out,metadata,rf,CMP-09,166.0,206.8059772947052,Competitor,UV Sun-Rain
+leave_one_type_out,market,ridge,SHP-06,94.48133561643834,179.8204297109986,Existing,UV Sun-Rain
+leave_one_type_out,market,ridge,CMP-09,166.0,168.33849885078845,Competitor,UV Sun-Rain
+leave_one_type_out,market,rf,SHP-06,94.48133561643834,156.01258134278564,Existing,UV Sun-Rain
+leave_one_type_out,market,rf,CMP-09,166.0,153.2691915560714,Competitor,UV Sun-Rain
+leave_one_type_out,image,ridge,SHP-06,94.48133561643834,174.6803390384692,Existing,UV Sun-Rain
+leave_one_type_out,image,ridge,CMP-09,166.0,160.16318300588634,Competitor,UV Sun-Rain
+leave_one_type_out,image,rf,SHP-06,94.48133561643834,141.28377721602936,Existing,UV Sun-Rain
+leave_one_type_out,image,rf,CMP-09,166.0,152.1000515716412,Competitor,UV Sun-Rain
+leave_one_type_out,baseline,global_mean,SHP-07,121.41643835616439,153.3445945141978,Existing,Windproof Vented
+leave_one_type_out,baseline,type_mean,SHP-07,121.41643835616439,153.3445945141978,Existing,Windproof Vented
+leave_one_type_out,baseline,global_mean,CMP-07,170.0,153.3445945141978,Competitor,Windproof Vented
+leave_one_type_out,baseline,type_mean,CMP-07,170.0,153.3445945141978,Competitor,Windproof Vented
+leave_one_type_out,metadata,ridge,SHP-07,121.41643835616439,117.52316844952432,Existing,Windproof Vented
+leave_one_type_out,metadata,ridge,CMP-07,170.0,148.73303218061685,Competitor,Windproof Vented
+leave_one_type_out,metadata,rf,SHP-07,121.41643835616439,96.03227166072385,Existing,Windproof Vented
+leave_one_type_out,metadata,rf,CMP-07,170.0,111.58735808522634,Competitor,Windproof Vented
+leave_one_type_out,market,ridge,SHP-07,121.41643835616439,112.37752687429008,Existing,Windproof Vented
+leave_one_type_out,market,ridge,CMP-07,170.0,138.7653682650638,Competitor,Windproof Vented
+leave_one_type_out,market,rf,SHP-07,121.41643835616439,103.64799168347486,Existing,Windproof Vented
+leave_one_type_out,market,rf,CMP-07,170.0,106.2042335295198,Competitor,Windproof Vented
+leave_one_type_out,image,ridge,SHP-07,121.41643835616439,122.73941415206922,Existing,Windproof Vented
+leave_one_type_out,image,ridge,CMP-07,170.0,136.0344025655621,Competitor,Windproof Vented
+leave_one_type_out,image,rf,SHP-07,121.41643835616439,112.303400429642,Existing,Windproof Vented
+leave_one_type_out,image,rf,CMP-07,170.0,111.42321897481587,Competitor,Windproof Vented
+leave_one_type_out,baseline,global_mean,SHP-08,79.34597602739726,157.21971133536667,Existing,Kids
+leave_one_type_out,baseline,type_mean,SHP-08,79.34597602739726,157.21971133536667,Existing,Kids
+leave_one_type_out,baseline,global_mean,CMP-06,166.0,157.21971133536667,Competitor,Kids
+leave_one_type_out,baseline,type_mean,CMP-06,166.0,157.21971133536667,Competitor,Kids
+leave_one_type_out,metadata,ridge,SHP-08,79.34597602739726,146.88108821051287,Existing,Kids
+leave_one_type_out,metadata,ridge,CMP-06,166.0,140.19468143135705,Competitor,Kids
+leave_one_type_out,metadata,rf,SHP-08,79.34597602739726,143.88615938538916,Existing,Kids
+leave_one_type_out,metadata,rf,CMP-06,166.0,160.71657810464393,Competitor,Kids
+leave_one_type_out,market,ridge,SHP-08,79.34597602739726,116.85727547058401,Existing,Kids
+leave_one_type_out,market,ridge,CMP-06,166.0,122.68170133031114,Competitor,Kids
+leave_one_type_out,market,rf,SHP-08,79.34597602739726,124.26203758185227,Existing,Kids
+leave_one_type_out,market,rf,CMP-06,166.0,132.9280835210752,Competitor,Kids
+leave_one_type_out,image,ridge,SHP-08,79.34597602739726,120.8378073155929,Existing,Kids
+leave_one_type_out,image,ridge,CMP-06,166.0,121.82791529399846,Competitor,Kids
+leave_one_type_out,image,rf,SHP-08,79.34597602739726,126.30789059719687,Existing,Kids
+leave_one_type_out,image,rf,CMP-06,166.0,136.33823236428196,Competitor,Kids
+leave_one_type_out,baseline,global_mean,SHP-09,86.68433219178081,158.3873050328113,Existing,Transparent Dome
+leave_one_type_out,baseline,type_mean,SHP-09,86.68433219178081,158.3873050328113,Existing,Transparent Dome
+leave_one_type_out,baseline,global_mean,CMP-08,133.0,158.3873050328113,Competitor,Transparent Dome
+leave_one_type_out,baseline,type_mean,CMP-08,133.0,158.3873050328113,Competitor,Transparent Dome
+leave_one_type_out,metadata,ridge,SHP-09,86.68433219178081,147.86477451748772,Existing,Transparent Dome
+leave_one_type_out,metadata,ridge,CMP-08,133.0,147.45342030833675,Competitor,Transparent Dome
+leave_one_type_out,metadata,rf,SHP-09,86.68433219178081,127.02979342101321,Existing,Transparent Dome
+leave_one_type_out,metadata,rf,CMP-08,133.0,155.00498963923317,Competitor,Transparent Dome
+leave_one_type_out,market,ridge,SHP-09,86.68433219178081,135.87939946403242,Existing,Transparent Dome
+leave_one_type_out,market,ridge,CMP-08,133.0,130.67003218840827,Competitor,Transparent Dome
+leave_one_type_out,market,rf,SHP-09,86.68433219178081,120.50937692090842,Existing,Transparent Dome
+leave_one_type_out,market,rf,CMP-08,133.0,142.72307602874332,Competitor,Transparent Dome
+leave_one_type_out,image,ridge,SHP-09,86.68433219178081,134.19569839514924,Existing,Transparent Dome
+leave_one_type_out,image,ridge,CMP-08,133.0,128.3330806673566,Competitor,Transparent Dome
+leave_one_type_out,image,rf,SHP-09,86.68433219178081,123.4368313954099,Existing,Transparent Dome
+leave_one_type_out,image,rf,CMP-08,133.0,140.68161085875474,Competitor,Transparent Dome
+leave_one_type_out,baseline,global_mean,SHP-10,133.8416095890411,149.86898569735783,Existing,Mini Pocket
+leave_one_type_out,baseline,type_mean,SHP-10,133.8416095890411,149.86898569735783,Existing,Mini Pocket
+leave_one_type_out,baseline,global_mean,CMP-10,233.0,149.86898569735783,Competitor,Mini Pocket
+leave_one_type_out,baseline,type_mean,CMP-10,233.0,149.86898569735783,Competitor,Mini Pocket
+leave_one_type_out,metadata,ridge,SHP-10,133.8416095890411,215.07018155787222,Existing,Mini Pocket
+leave_one_type_out,metadata,ridge,CMP-10,233.0,185.7598716402084,Competitor,Mini Pocket
+leave_one_type_out,metadata,rf,SHP-10,133.8416095890411,217.58287607665537,Existing,Mini Pocket
+leave_one_type_out,metadata,rf,CMP-10,233.0,214.5240542650651,Competitor,Mini Pocket
+leave_one_type_out,market,ridge,SHP-10,133.8416095890411,201.10291468353876,Existing,Mini Pocket
+leave_one_type_out,market,ridge,CMP-10,233.0,200.22292494618998,Competitor,Mini Pocket
+leave_one_type_out,market,rf,SHP-10,133.8416095890411,164.8515288720272,Existing,Mini Pocket
+leave_one_type_out,market,rf,CMP-10,233.0,194.00920440317105,Competitor,Mini Pocket
+leave_one_type_out,image,ridge,SHP-10,133.8416095890411,191.0700552406262,Existing,Mini Pocket
+leave_one_type_out,image,ridge,CMP-10,233.0,188.31370081807185,Competitor,Mini Pocket
+leave_one_type_out,image,rf,SHP-10,133.8416095890411,165.78264207162127,Existing,Mini Pocket
+leave_one_type_out,image,rf,CMP-10,233.0,197.20420151405506,Competitor,Mini Pocket
+leave_one_type_out,baseline,global_mean,CMP-04,37.0,164.12971660067834,Competitor,Golf
+leave_one_type_out,baseline,type_mean,CMP-04,37.0,164.12971660067834,Competitor,Golf
+leave_one_type_out,metadata,ridge,CMP-04,37.0,149.99841228060603,Competitor,Golf
+leave_one_type_out,metadata,rf,CMP-04,37.0,163.29453353723733,Competitor,Golf
+leave_one_type_out,market,ridge,CMP-04,37.0,98.82083798557433,Competitor,Golf
+leave_one_type_out,market,rf,CMP-04,37.0,145.59671410304733,Competitor,Golf
+leave_one_type_out,image,ridge,CMP-04,37.0,100.62660621207849,Competitor,Golf
+leave_one_type_out,image,rf,CMP-04,37.0,152.7815564881734,Competitor,Golf

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.DS_Store
+# Generated artefacts (rebuild with `python scripts/build_all.py`)
+rainbiz.db-journal
+backups/*.db
+uploads/*
+!uploads/.gitkeep
+dataset/processed/weather_cache/

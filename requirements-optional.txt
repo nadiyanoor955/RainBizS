@@ -1,0 +1,4 @@
+# OPTIONAL: deep image encoder (ResNet-18). About 200 MB. The app works without it (HOG+colour fallback).
+# Install with: pip install -r requirements-optional.txt
+torch>=2.2
+torchvision>=0.17

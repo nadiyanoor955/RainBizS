@@ -1,0 +1,16 @@
+# Exact versions the project was developed and tested with (Python 3.12, macOS). Use if `pip install -r requirements.txt` gives problems.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+statsmodels==0.15.0
+plotly==7.2.0
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+openai==3.68.0
+python-dotenv==1.2.4
+requests==2.34.2
+joblib==1.6.0
+pytest==9.2.0

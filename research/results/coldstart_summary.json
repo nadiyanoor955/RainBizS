@@ -1,0 +1,32 @@
+{
+  "production": {
+    "metadata": {
+      "algo": "rf",
+      "lopo_wape": 35.90692370448032,
+      "lopo_mae": 62.206505746614994,
+      "log_resid_q20": -0.3767500221427766,
+      "log_resid_q80": 0.26413210458880926
+    },
+    "market": {
+      "algo": "rf",
+      "lopo_wape": 33.26735203081968,
+      "lopo_mae": 57.63361245624145,
+      "log_resid_q20": -0.3513558913532853,
+      "log_resid_q80": 0.3532890491673616
+    },
+    "image": {
+      "algo": "rf",
+      "lopo_wape": 35.790858038185135,
+      "lopo_mae": 62.00542921895703,
+      "log_resid_q20": -0.36718123243401657,
+      "log_resid_q80": 0.366078474759335
+    }
+  },
+  "config": {
+    "encoder": "hog_color",
+    "seed": 42,
+    "dataset_version": "67d866fe5f11",
+    "n_visual_components": 6
+  },
+  "n_labelled": 20
+}

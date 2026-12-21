@@ -1,0 +1,26 @@
+product_id,product_name,brand_name,product_group,product_type,colour,material,canopy_size,fold_count,opening_mechanism,handle_type,design_style,windproof,waterproof_rating,product_stage,image_directory,secondary_colour,list_price
+SHP-01,Classic Compact 3-Fold,Shop Select,Existing,Compact Folding,Black,Polyester,21,3,Manual,Straight Grip,Solid Classic,False,3,Active - in stock,dataset/images/existing/SHP-01,Grey,16.0
+SHP-02,Navy Auto-Open Folding,Shop Select,Existing,Auto-Open Folding,Navy,Pongee,23,3,Auto Open,Ergonomic Rubber,Minimalist,True,4,Active - in stock,dataset/images/existing/SHP-02,Grey,24.0
+SHP-03,Blossom Floral Compact,Shop Select,Existing,Compact Folding,Pink,Polyester,21,3,Manual,Wrist-Loop,Floral,False,3,Active - in stock,dataset/images/existing/SHP-03,White,17.0
+SHP-04,Gentleman Stick Black,Shop Select,Existing,Stick,Black,Nylon,30,0,Auto Open,Wooden Crook,Solid Classic,False,3,Active - in stock,dataset/images/existing/SHP-04,Grey,25.0
+SHP-05,Stripe Stick Blue,Shop Select,Existing,Stick,Royal Blue,Pongee,27,0,Manual,J-Hook,Striped,False,3,Active - in stock,dataset/images/existing/SHP-05,White,20.0
+SHP-06,Sunshield UV Folding,Shop Select,Existing,UV Sun-Rain,Grey,Pongee (UV-coated),23,3,Manual,Straight Grip,Solid Classic,False,4,Active - in stock,dataset/images/existing/SHP-06,Beige,22.0
+SHP-07,Storm Vented Windproof,Shop Select,Existing,Windproof Vented,Burgundy,Pongee,48,0,Auto Open,Ergonomic Rubber,Solid Classic,True,5,Active - in stock,dataset/images/existing/SHP-07,Black,33.0
+SHP-08,Kids Rainbow Dots,Shop Select,Existing,Kids,Yellow,Nylon,18,0,Manual,J-Hook,Polka Dot,False,3,Active - in stock,dataset/images/existing/SHP-08,Red,11.0
+SHP-09,Clear Bubble Dome,Shop Select,Existing,Transparent Dome,Clear,POE Transparent,32,0,Manual,J-Hook,Transparent Clear,False,2,Active - in stock,dataset/images/existing/SHP-09,Black,21.0
+SHP-10,Pocket Mini 5-Fold,Shop Select,Existing,Mini Pocket,Teal,Polyester,19,5,Manual,Straight Grip,Geometric,False,3,Active - in stock,dataset/images/existing/SHP-10,White,12.5
+CMP-01,StormGuard Pro Compact,StormGuard,Competitor,Auto-Open Folding,Black,Pongee,23,3,Auto Open/Close,Ergonomic Rubber,Solid Classic,True,4,Active - market,dataset/images/competitor/CMP-01,Grey,29.5
+CMP-02,StormGuard Basic Stick,StormGuard,Competitor,Stick,Black,Polyester,27,0,Manual,J-Hook,Solid Classic,False,2,Active - market,dataset/images/competitor/CMP-02,Grey,19.3
+CMP-03,Nimbus Cloud Compact,NimbusCo,Competitor,Compact Folding,Sky Blue,Polyester,21,3,Manual,Wrist-Loop,Ombre Gradient,False,3,Active - market,dataset/images/competitor/CMP-03,White,17.3
+CMP-04,Nimbus Golf Elite,NimbusCo,Competitor,Golf,Green,Pongee,62,0,Auto Open,Ergonomic Rubber,Striped,True,4,Active - market,dataset/images/competitor/CMP-04,White,49.0
+CMP-05,Parasolix Floral Auto,Parasolix,Competitor,Auto-Open Folding,Red,Polyester,23,3,Auto Open,Wrist-Loop,Floral,False,3,Active - market,dataset/images/competitor/CMP-05,White,22.9
+CMP-06,Parasolix Kids Safari,Parasolix,Competitor,Kids,Orange,Nylon,18,0,Manual,J-Hook,Kids Print,False,3,Active - market,dataset/images/competitor/CMP-06,Green,10.0
+CMP-07,DropWard Windproof Max,DropWard,Competitor,Windproof Vented,Black,Pongee,48,0,Auto Open/Close,Ergonomic Rubber,Minimalist,True,5,Active - market,dataset/images/competitor/CMP-07,Teal,37.6
+CMP-08,DropWard Clear Classic,DropWard,Competitor,Transparent Dome,Clear,POE Transparent,34,0,Manual,J-Hook,Transparent Clear,False,2,Active - market,dataset/images/competitor/CMP-08,Navy,22.8
+CMP-09,AeroShade UV Lite,AeroShade,Competitor,UV Sun-Rain,Beige,Pongee (UV-coated),23,3,Manual,Straight Grip,Solid Classic,False,4,Active - market,dataset/images/competitor/CMP-09,White,25.7
+CMP-10,AeroShade Micro 5-Fold,AeroShade,Competitor,Mini Pocket,Purple,Polyester,20,5,Manual,Straight Grip,Polka Dot,False,3,Active - market,dataset/images/competitor/CMP-10,White,10.9
+NEW-01,Rainora Aero Compact,Rainora,New-Brand Candidate,Auto-Open Folding,Navy,Pongee,23,3,Auto Open/Close,Ergonomic Rubber,Minimalist,True,5,Concept,dataset/images/candidate/NEW-01,Teal,26.0
+NEW-02,Rainora Bloom,Rainora,New-Brand Candidate,Compact Folding,Pink,Polyester,21,3,Manual,Wrist-Loop,Floral,False,3,Concept,dataset/images/candidate/NEW-02,Burgundy,17.0
+NEW-03,Rainora Clear Dome,Rainora,New-Brand Candidate,Transparent Dome,Clear,POE Transparent,34,0,Auto Open,J-Hook,Transparent Clear,False,3,Concept,dataset/images/candidate/NEW-03,Navy,24.0
+NEW-04,Rainora Urban Stick,Rainora,New-Brand Candidate,Stick,Black,Polyester,27,0,Manual,Wooden Crook,Solid Classic,False,3,Concept,dataset/images/candidate/NEW-04,Grey,14.0
+NEW-05,Rainora Kids Splash,Rainora,New-Brand Candidate,Kids,Green,Nylon,18,0,Manual,J-Hook,Kids Print,False,3,Concept,dataset/images/candidate/NEW-05,Yellow,12.0

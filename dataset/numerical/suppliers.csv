@@ -1,0 +1,4 @@
+supplier_id,supplier_name,price_multiplier,reliability,lead_time_days,moq
+SUP-A,Metro Wholesale,1.0,0.93,4,24
+SUP-B,Sunrise Imports,0.95,0.88,7,48
+SUP-C,Delta Trading Co.,1.08,0.97,3,12

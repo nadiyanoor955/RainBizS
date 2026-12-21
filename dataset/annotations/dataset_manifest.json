@@ -1,0 +1,46 @@
+{
+  "dataset_version": "67d866fe5f11",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-14T05:28:51+00:00",
+  "synthetic": true,
+  "generator_config": {
+    "seed": 42,
+    "start_date": "2024-12-15",
+    "n_days": 730,
+    "n_existing": 10,
+    "n_competitor": 10,
+    "n_candidate": 5,
+    "n_suppliers": 3,
+    "n_segments": 7,
+    "images_per_product": 3,
+    "supplier_quote_every_days": 7,
+    "climate_profile": "tropical_monsoon",
+    "demand_noise_k": 14.0,
+    "annual_growth": 0.08
+  },
+  "row_counts": {
+    "products": 25,
+    "daily_sales": 7300,
+    "weather_daily": 730,
+    "supplier_prices": 3150,
+    "inventory_daily": 7300,
+    "competitor_market": 10,
+    "customer_preferences": 63,
+    "financial_costs": 15,
+    "brand_launch_scenarios": 5,
+    "suppliers": 3
+  },
+  "table_hashes": {
+    "products": "260a2e0b1589760e21ef78dbde8a70a1408e713d2377562a0e4e927c188630a1",
+    "daily_sales": "926befc534261a0b3a09a189458d2110c9204f3804906072e15f59f1a2f278cf",
+    "weather_daily": "8c30f4745760e28a5292a4722345677cd1e3a4da048aa5d62261da697589b25a",
+    "supplier_prices": "583f5eb76aad4b121a2559df4f45d9840a219ee58845beb7564f31f4f9084d14",
+    "inventory_daily": "ce533a7dff3232bdb7a5a418d19f879162eb907d3a348c2d6e69d8ae008a3e8c",
+    "competitor_market": "6ae62ae037487b13d3c28eb5fa0e392ed92ade830a660faf8de1f767b2eb4062",
+    "customer_preferences": "8ff2f9d5d869dcd8f9169c6ca5af4bba877f2d54599edcd2ce48fd82e49a04b0",
+    "financial_costs": "935cf3441115c63c6d9c6bff8c2ad72bd08922a57cbba6bf5f99033b2a77e34f",
+    "brand_launch_scenarios": "29b5ed82306b2748363ff7a466e67058c39e30c7907b02ada91bc42a199bdc14",
+    "suppliers": "8f01c4ad7da5ccbacaf31ec08172f667f7dbd43682afe587896732aed8f3a285"
+  },
+  "notice": "All numerical tables are SYNTHETIC. They are not real market research."
+}

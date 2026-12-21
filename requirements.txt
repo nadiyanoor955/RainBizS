@@ -1,0 +1,16 @@
+# RainBiz — Python 3.11 or 3.12 (developed and tested on 3.12)
+streamlit>=1.40
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.11
+statsmodels>=0.14
+plotly>=5.20
+pillow>=10.0
+opencv-python-headless>=4.9
+scikit-image>=0.22
+openai>=1.40
+python-dotenv>=1.0
+requests>=2.31
+joblib>=1.3
+pytest>=8.0
